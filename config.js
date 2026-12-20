@@ -2,7 +2,7 @@
 const project = {
   name: "Gelique de Castro",
   team: "Ayuda Copilot · Individual project",
-  video: "https://youtu.be/lve9rOIxvvM",
+  video: "",
   contribution: "Selected the public assistance case and commissioned an AI-assisted simulator draft. Final review and presentation pending.",
   verification: "Automated checks were run with AI assistance. Independent student verification is pending."
 };
